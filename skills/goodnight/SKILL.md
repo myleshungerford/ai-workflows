@@ -111,3 +111,5 @@ Never infer push permission from the repository being private. Honor permission 
 ## 7. Close out
 
 Briefly report the result of all three spotters and the process-dictionary question, even if each found nothing. Include what you added to the process dictionary or other reference document, the handoff outcome (skipped, updated, or new) with its location or the reason for skipping, verification gaps, Git status if relevant, and the next useful action. Do not reproduce the whole handoff.
+
+If the project keeps a running to-do list, list any small findings or follow-ups from this session that have no item on it, one line each. Do not add them yourself. An item goes on the list only when the user says yes, because every new item is future work they are agreeing to. Notes on existing items need no permission. If there are no leftovers, say nothing.
